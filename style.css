@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+li {
+    cursor: pointer;
+    margin: 5px 0;
+    color: blue;
+}
+
+li:hover {
+    text-decoration: underline;
+}
+
+#repoDetails {
+    margin-top: 20px;
+}
